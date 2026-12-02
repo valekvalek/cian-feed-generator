@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <feed>
   <feed_version>2</feed_version>
-  <generated>2026-12-01T11:48:19Z</generated>
+  <generated>2026-12-02T10:51:01Z</generated>
   <object>
     <ExternalId>4fc4f514-81c5-40c0-bf98-608e5f6855e7</ExternalId>
     <Description>ЖК СЕЗАР СИТИ, корпус 2, этаж 5, квартира 44</Description>
@@ -718,54 +718,6 @@
     </Building>
     <BargainTerms>
       <Price>25734168</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>c1085fef-84cc-4a6d-a7d9-973467cbea9f</ExternalId>
-    <Description>ЖК СЕЗАР СИТИ, корпус 2, этаж 17, квартира 176</Description>
-    <Category>newBuildingFlatSale</Category>
-    <Address>Россия, Москва, 2-й Хорошёвский проезд, 7, стр. 8</Address>
-    <FlatRoomsCount>1</FlatRoomsCount>
-    <TotalArea>43.23</TotalArea>
-    <FloorNumber>17</FloorNumber>
-    <JKSchema>
-      <Id>4850351</Id>
-      <Name>СЕЗАР СИТИ</Name>
-      <House>
-        <Id>2</Id>
-        <Name>2</Name>
-        <Flat>
-          <FlatNumber>176</FlatNumber>
-          <SectionNumber>1</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@sezargroup.ru</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/sezar/layouts/e4fd08dd5f6ee2c36f43d35828c583370414e5d8770355a3f7c856e1a3afa2ab.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/sezar/layouts/516c66e3ff088d23b7a9e5c27801e1dbbae8fd24d640f7c97e38f67521bcbca6.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Url>https://sezar-group.ru/projects/sezarcity/flats/SC_1_2_1_17_176</Url>
-    <Building>
-      <FloorsCount>28</FloorsCount>
-      <Deadline>
-        <Quarter>third</Quarter>
-        <Year>2027</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>25756434</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6723,22 +6675,22 @@
     </BargainTerms>
   </object>
   <object>
-    <ExternalId>d62fec26-09c4-47e0-8d53-5147be332215</ExternalId>
-    <Description>ЖК СЕЗАР СИТИ, корпус 1, этаж 3, квартира 48</Description>
+    <ExternalId>be133286-f6c1-41a6-bcdd-b96a579c7b95</ExternalId>
+    <Description>ЖК СЕЗАР СИТИ, корпус 2, этаж 6, квартира 48</Description>
     <Category>newBuildingFlatSale</Category>
     <Address>Россия, Москва, 2-й Хорошёвский проезд, 7, стр. 8</Address>
     <FlatRoomsCount>1</FlatRoomsCount>
-    <TotalArea>49.03</TotalArea>
-    <FloorNumber>3</FloorNumber>
+    <TotalArea>50.20</TotalArea>
+    <FloorNumber>6</FloorNumber>
     <JKSchema>
       <Id>4850351</Id>
       <Name>СЕЗАР СИТИ</Name>
       <House>
-        <Id>1</Id>
-        <Name>1</Name>
+        <Id>2</Id>
+        <Name>2</Name>
         <Flat>
           <FlatNumber>48</FlatNumber>
-          <SectionNumber>2</SectionNumber>
+          <SectionNumber>1</SectionNumber>
         </Flat>
       </House>
     </JKSchema>
@@ -6746,18 +6698,18 @@
       <Email>info@sezargroup.ru</Email>
     </SubAgent>
     <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/sezar/layouts/8d66261876c4d7b8b4306aa106c4c45cde6d50bf637f154f18520e2013be8a8f.png</FullUrl>
+      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/sezar/layouts/848842d80926161ed3e610add9485c62127b7034737b33b8816bde0fdce37f1d.png</FullUrl>
       <PhotoType>realtyObjectLayout</PhotoType>
     </LayoutPhoto>
     <Photos>
       <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/sezar/layouts/5a3778b1ce733fa7afaa85fdc20aee5ff251db353f5990590e82d9ccf6d317c3.png</FullUrl>
+        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/sezar/layouts/6c2bf1f92a0bc9ea3893aa52d22eb878ab5d44c47168242da4c0ddbc7d89f553.png</FullUrl>
         <PhotoType>realtyObject</PhotoType>
       </PhotoSchema>
     </Photos>
-    <Url>https://sezar-group.ru/projects/sezarcity/flats/SC_1_1_2_3_48</Url>
+    <Url>https://sezar-group.ru/projects/sezarcity/flats/SC_1_2_1_6_48</Url>
     <Building>
-      <FloorsCount>15</FloorsCount>
+      <FloorsCount>28</FloorsCount>
       <Deadline>
         <Quarter>third</Quarter>
         <Year>2027</Year>
@@ -9411,54 +9363,6 @@
     </BargainTerms>
   </object>
   <object>
-    <ExternalId>ae361803-3eac-4f45-acbd-d44816f9deb2</ExternalId>
-    <Description>ЖК СЕЗАР СИТИ, корпус 3, этаж 17, квартира 169</Description>
-    <Category>newBuildingFlatSale</Category>
-    <Address>Россия, Москва, 2-й Хорошёвский проезд, 7, стр. 8</Address>
-    <FlatRoomsCount>2</FlatRoomsCount>
-    <TotalArea>74.08</TotalArea>
-    <FloorNumber>17</FloorNumber>
-    <JKSchema>
-      <Id>4850351</Id>
-      <Name>СЕЗАР СИТИ</Name>
-      <House>
-        <Id>3</Id>
-        <Name>3</Name>
-        <Flat>
-          <FlatNumber>169</FlatNumber>
-          <SectionNumber>1</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@sezargroup.ru</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/sezar/layouts/baebd614ff3cc205d02c68863c969d3520aa3ca463ef050ef6a8f6145b769a64.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/sezar/layouts/31c57b75d99541eb88f7dfb92e825d79b60103934d34c505037b7659fd30a017.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Url>https://sezar-group.ru/projects/sezarcity/flats/SC_1_3_1_17_169</Url>
-    <Building>
-      <FloorsCount>51</FloorsCount>
-      <Deadline>
-        <Quarter>fourth</Quarter>
-        <Year>2027</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>37869696</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
     <ExternalId>f0610513-2cce-4d53-90ef-2202385025a0</ExternalId>
     <Description>ЖК СЕЗАР СИТИ, корпус 3, этаж 33, квартира 345</Description>
     <Category>newBuildingFlatSale</Category>
@@ -9555,54 +9459,6 @@
     </BargainTerms>
   </object>
   <object>
-    <ExternalId>2657fde9-7ab2-473f-85f0-6362942076e7</ExternalId>
-    <Description>ЖК СЕЗАР СИТИ, корпус 4, этаж 32, квартира 333</Description>
-    <Category>newBuildingFlatSale</Category>
-    <Address>Россия, Москва, 2-й Хорошёвский проезд, 7, стр. 8</Address>
-    <FlatRoomsCount>2</FlatRoomsCount>
-    <TotalArea>65.53</TotalArea>
-    <FloorNumber>32</FloorNumber>
-    <JKSchema>
-      <Id>4850351</Id>
-      <Name>СЕЗАР СИТИ</Name>
-      <House>
-        <Id>4</Id>
-        <Name>4</Name>
-        <Flat>
-          <FlatNumber>333</FlatNumber>
-          <SectionNumber>1</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@sezargroup.ru</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/sezar/layouts/b3e2887a676a22c8d52e73455fec40b09c2f6f27aca147c633db41984824b1ea.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/sezar/layouts/0686b3c7b1ec97b44224719d15e91bc8a437d1d6e5c66e320b640e64fc351263.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Url>https://sezar-group.ru/projects/sezarcity/flats/SC_1_4_1_32_333</Url>
-    <Building>
-      <FloorsCount>35</FloorsCount>
-      <Deadline>
-        <Quarter>fourth</Quarter>
-        <Year>2027</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>38007400</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
     <ExternalId>ac0b36fb-e166-42d0-b3e0-de81b42129f6</ExternalId>
     <Description>ЖК СЕЗАР СИТИ, корпус 3, этаж 15, квартира 147</Description>
     <Category>newBuildingFlatSale</Category>
@@ -9694,6 +9550,54 @@
     </Building>
     <BargainTerms>
       <Price>38106752</Price>
+      <Currency>rur</Currency>
+      <MortgageAllowed>true</MortgageAllowed>
+    </BargainTerms>
+  </object>
+  <object>
+    <ExternalId>ae361803-3eac-4f45-acbd-d44816f9deb2</ExternalId>
+    <Description>ЖК СЕЗАР СИТИ, корпус 3, этаж 17, квартира 169</Description>
+    <Category>newBuildingFlatSale</Category>
+    <Address>Россия, Москва, 2-й Хорошёвский проезд, 7, стр. 8</Address>
+    <FlatRoomsCount>2</FlatRoomsCount>
+    <TotalArea>74.08</TotalArea>
+    <FloorNumber>17</FloorNumber>
+    <JKSchema>
+      <Id>4850351</Id>
+      <Name>СЕЗАР СИТИ</Name>
+      <House>
+        <Id>3</Id>
+        <Name>3</Name>
+        <Flat>
+          <FlatNumber>169</FlatNumber>
+          <SectionNumber>1</SectionNumber>
+        </Flat>
+      </House>
+    </JKSchema>
+    <SubAgent>
+      <Email>info@sezargroup.ru</Email>
+    </SubAgent>
+    <LayoutPhoto>
+      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/sezar/layouts/baebd614ff3cc205d02c68863c969d3520aa3ca463ef050ef6a8f6145b769a64.png</FullUrl>
+      <PhotoType>realtyObjectLayout</PhotoType>
+    </LayoutPhoto>
+    <Photos>
+      <PhotoSchema>
+        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/sezar/layouts/31c57b75d99541eb88f7dfb92e825d79b60103934d34c505037b7659fd30a017.png</FullUrl>
+        <PhotoType>realtyObject</PhotoType>
+      </PhotoSchema>
+    </Photos>
+    <Url>https://sezar-group.ru/projects/sezarcity/flats/SC_1_3_1_17_169</Url>
+    <Building>
+      <FloorsCount>51</FloorsCount>
+      <Deadline>
+        <Quarter>fourth</Quarter>
+        <Year>2027</Year>
+        <IsComplete>false</IsComplete>
+      </Deadline>
+    </Building>
+    <BargainTerms>
+      <Price>38166016</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
