@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <feed>
   <feed_version>2</feed_version>
-  <generated>2026-12-11T20:45:54Z</generated>
+  <generated>2026-12-12T11:00:09Z</generated>
   <object>
     <ExternalId>38</ExternalId>
     <Description>ЖК Легенда Марусино, этаж 2, номер квартиры К38</Description>
@@ -47,7 +47,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>13121656</Price>
+      <Price>13383256</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -97,7 +97,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>6661359</Price>
+      <Price>6761759</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -147,7 +147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9053079</Price>
+      <Price>9217079</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -197,7 +197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12983439</Price>
+      <Price>13239439</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -247,7 +247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>7114013</Price>
+      <Price>7236413</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -297,7 +297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9207643</Price>
+      <Price>9374443</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -347,7 +347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>10640162</Price>
+      <Price>10835762</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -397,7 +397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9560934</Price>
+      <Price>9734134</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -447,7 +447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>14880573</Price>
+      <Price>15180573</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -497,7 +497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12305000</Price>
+      <Price>12465400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -547,7 +547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9131000</Price>
+      <Price>9228600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -597,7 +597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>16711000</Price>
+      <Price>16935400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -647,7 +647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>17626000</Price>
+      <Price>17884800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -697,7 +697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12888000</Price>
+      <Price>13056000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -747,7 +747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12765000</Price>
+      <Price>12931400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -797,7 +797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12765000</Price>
+      <Price>12931400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -847,7 +847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>17675000</Price>
+      <Price>17937400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -897,7 +897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12765000</Price>
+      <Price>12931400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -947,7 +947,57 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>17621000</Price>
+      <Price>17882600</Price>
+      <Currency>rur</Currency>
+      <MortgageAllowed>true</MortgageAllowed>
+    </BargainTerms>
+  </object>
+  <object>
+    <ExternalId>54</ExternalId>
+    <Description>ЖК Легенда Марусино, этаж 5, номер квартиры К54</Description>
+    <Category>newBuildingFlatSale</Category>
+    <FlatOnFloorNumber>2</FlatOnFloorNumber>
+    <Address>Россия, Московская область, Люберцы, Марусино</Address>
+    <FlatRoomsCount>1</FlatRoomsCount>
+    <TotalArea>41.6</TotalArea>
+    <LivingArea>16.0</LivingArea>
+    <KitchenArea>15.4</KitchenArea>
+    <FloorNumber>5</FloorNumber>
+    <JKSchema>
+      <Id>5139780</Id>
+      <Name>Легенда Марусино</Name>
+      <House>
+        <Id>1.1</Id>
+        <Name>1.1</Name>
+        <Flat>
+          <FlatNumber>К54</FlatNumber>
+          <SectionNumber>2</SectionNumber>
+        </Flat>
+      </House>
+    </JKSchema>
+    <SubAgent>
+      <Email>info@rusich.group</Email>
+    </SubAgent>
+    <LayoutPhoto>
+      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/d6fa384426b5ec5e968210ef136189dfdebf2cce242dc8ecc95807ae5630c6fd.png</FullUrl>
+      <PhotoType>realtyObjectLayout</PhotoType>
+    </LayoutPhoto>
+    <Photos>
+      <PhotoSchema>
+        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/41fbb8166c0a249b5df88580cc8466cfdd4dc0c05fb3f431ca164605f885f0fa.png</FullUrl>
+        <PhotoType>realtyObject</PhotoType>
+      </PhotoSchema>
+    </Photos>
+    <Building>
+      <FloorsCount>7</FloorsCount>
+      <Deadline>
+        <Quarter>fourth</Quarter>
+        <Year>2026</Year>
+        <IsComplete>false</IsComplete>
+      </Deadline>
+    </Building>
+    <BargainTerms>
+      <Price>9136192</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -997,7 +1047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>17675000</Price>
+      <Price>17937400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1047,7 +1097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12765000</Price>
+      <Price>12931400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1097,7 +1147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9206000</Price>
+      <Price>9304400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1147,7 +1197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>17621000</Price>
+      <Price>17882600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1197,21 +1247,21 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11898000</Price>
+      <Price>12051600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
   <object>
-    <ExternalId>68</ExternalId>
-    <Description>ЖК Легенда Марусино, этаж 1, номер квартиры К68</Description>
+    <ExternalId>72</ExternalId>
+    <Description>ЖК Легенда Марусино, этаж 1, номер квартиры К72</Description>
     <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>2</FlatOnFloorNumber>
+    <FlatOnFloorNumber>6</FlatOnFloorNumber>
     <Address>Россия, Московская область, Люберцы, Марусино</Address>
-    <FlatRoomsCount>3</FlatRoomsCount>
-    <TotalArea>72.6</TotalArea>
-    <LivingArea>47.6</LivingArea>
-    <KitchenArea>4.8</KitchenArea>
+    <FlatRoomsCount>2</FlatRoomsCount>
+    <TotalArea>57.1</TotalArea>
+    <LivingArea>29.0</LivingArea>
+    <KitchenArea>16.0</KitchenArea>
     <FloorNumber>1</FloorNumber>
     <JKSchema>
       <Id>5139780</Id>
@@ -1220,7 +1270,7 @@
         <Id>1.1</Id>
         <Name>1.1</Name>
         <Flat>
-          <FlatNumber>К68</FlatNumber>
+          <FlatNumber>К72</FlatNumber>
           <SectionNumber>3</SectionNumber>
         </Flat>
       </House>
@@ -1229,7 +1279,7 @@
       <Email>info@rusich.group</Email>
     </SubAgent>
     <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/23e38e4336bff3283b90b30364c516e48a5f779df026b7d74fa4855186f0d3ef.png</FullUrl>
+      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/0eae8406f18822de88cde043c85b93222d93654d406600fa9187fd85c9c50892.png</FullUrl>
       <PhotoType>realtyObjectLayout</PhotoType>
     </LayoutPhoto>
     <Photos>
@@ -1247,7 +1297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>19561000</Price>
+      <Price>17237400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1297,7 +1347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>13041000</Price>
+      <Price>13211000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1347,7 +1397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>19453000</Price>
+      <Price>19741800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1397,7 +1447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12735000</Price>
+      <Price>12901000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1447,7 +1497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>16979000</Price>
+      <Price>17207000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1497,7 +1547,57 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12888000</Price>
+      <Price>13056000</Price>
+      <Currency>rur</Currency>
+      <MortgageAllowed>true</MortgageAllowed>
+    </BargainTerms>
+  </object>
+  <object>
+    <ExternalId>82</ExternalId>
+    <Description>ЖК Легенда Марусино, этаж 3, номер квартиры К82</Description>
+    <Category>newBuildingFlatSale</Category>
+    <FlatOnFloorNumber>1</FlatOnFloorNumber>
+    <Address>Россия, Московская область, Люберцы, Марусино</Address>
+    <FlatRoomsCount>2</FlatRoomsCount>
+    <TotalArea>46.9</TotalArea>
+    <LivingArea>29.9</LivingArea>
+    <KitchenArea>5.2</KitchenArea>
+    <FloorNumber>3</FloorNumber>
+    <JKSchema>
+      <Id>5139780</Id>
+      <Name>Легенда Марусино</Name>
+      <House>
+        <Id>1.1</Id>
+        <Name>1.1</Name>
+        <Flat>
+          <FlatNumber>К82</FlatNumber>
+          <SectionNumber>3</SectionNumber>
+        </Flat>
+      </House>
+    </JKSchema>
+    <SubAgent>
+      <Email>info@rusich.group</Email>
+    </SubAgent>
+    <LayoutPhoto>
+      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/c437a10ad5743cf87076f483166564b63811881c5c6e746a5f1b441025e4bf94.png</FullUrl>
+      <PhotoType>realtyObjectLayout</PhotoType>
+    </LayoutPhoto>
+    <Photos>
+      <PhotoSchema>
+        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/b162d5b4d003a011c6af1fb5fa03863e026db24fa62baa2b142eac9a1b54f1fe.png</FullUrl>
+        <PhotoType>realtyObject</PhotoType>
+      </PhotoSchema>
+    </Photos>
+    <Building>
+      <FloorsCount>7</FloorsCount>
+      <Deadline>
+        <Quarter>fourth</Quarter>
+        <Year>2026</Year>
+        <IsComplete>false</IsComplete>
+      </Deadline>
+    </Building>
+    <BargainTerms>
+      <Price>10393978</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1547,7 +1647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>19480000</Price>
+      <Price>19769200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1597,7 +1697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>8270000</Price>
+      <Price>8358400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1647,7 +1747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12888000</Price>
+      <Price>13056000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1697,7 +1797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>19453000</Price>
+      <Price>19741800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1747,7 +1847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12735000</Price>
+      <Price>12901000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1797,7 +1897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12888000</Price>
+      <Price>13056000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1847,7 +1947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>19480000</Price>
+      <Price>19769200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1897,7 +1997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>8270000</Price>
+      <Price>8358400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1947,7 +2047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>16919000</Price>
+      <Price>17146200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1997,7 +2097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>19453000</Price>
+      <Price>19741800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2047,7 +2147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12735000</Price>
+      <Price>12901000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2097,7 +2197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12888000</Price>
+      <Price>13056000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2147,7 +2247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12084000</Price>
+      <Price>12240000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2197,7 +2297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12489000</Price>
+      <Price>12651800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2247,7 +2347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18405000</Price>
+      <Price>18653400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2297,7 +2397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>8832000</Price>
+      <Price>8926400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2347,7 +2447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2397,7 +2497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>8757000</Price>
+      <Price>8850600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2447,7 +2547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11960000</Price>
+      <Price>12114400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2497,7 +2597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>17575000</Price>
+      <Price>17811000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2547,7 +2647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18405000</Price>
+      <Price>18653400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2597,7 +2697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2647,7 +2747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>8757000</Price>
+      <Price>8850600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2697,7 +2797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12084000</Price>
+      <Price>12240000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2747,7 +2847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>17515000</Price>
+      <Price>17750200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2797,7 +2897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18405000</Price>
+      <Price>18653400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2847,7 +2947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>8832000</Price>
+      <Price>8926400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2897,7 +2997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2947,7 +3047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>8832000</Price>
+      <Price>8926400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2997,7 +3097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12022000</Price>
+      <Price>12177200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3047,7 +3147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11991000</Price>
+      <Price>12145800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3097,7 +3197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3147,7 +3247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>8794000</Price>
+      <Price>8888000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3197,7 +3297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12053000</Price>
+      <Price>12208600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3247,7 +3347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3297,7 +3397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>8869000</Price>
+      <Price>8963800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3347,7 +3447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>17545000</Price>
+      <Price>17780600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3397,7 +3497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12239000</Price>
+      <Price>12397000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3447,7 +3547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>8719000</Price>
+      <Price>8812200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3497,7 +3597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3547,7 +3647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>8794000</Price>
+      <Price>8888000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3597,7 +3697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3647,7 +3747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>8719000</Price>
+      <Price>8812200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3697,7 +3797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>17490000</Price>
+      <Price>17746800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3747,7 +3847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3797,7 +3897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>17435000</Price>
+      <Price>17691000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3847,7 +3947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>8719000</Price>
+      <Price>8812200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3897,7 +3997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12397000</Price>
+      <Price>12558600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3947,7 +4047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>17490000</Price>
+      <Price>17746800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3997,7 +4097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>16960000</Price>
+      <Price>17170800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4047,7 +4147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12980000</Price>
+      <Price>13149200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4097,7 +4197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12305000</Price>
+      <Price>12465400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4147,7 +4247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>17990000</Price>
+      <Price>18232800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4197,7 +4297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>16141000</Price>
+      <Price>16351400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4247,7 +4347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12332000</Price>
+      <Price>12491200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4297,7 +4397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>13072000</Price>
+      <Price>13242400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4347,7 +4447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18672000</Price>
+      <Price>18924000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4397,7 +4497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12827000</Price>
+      <Price>12994200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4447,7 +4547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>13041000</Price>
+      <Price>13211000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4497,7 +4597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18701000</Price>
+      <Price>18953400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4547,7 +4647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12827000</Price>
+      <Price>12994200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4597,7 +4697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18672000</Price>
+      <Price>18924000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4647,7 +4747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12796000</Price>
+      <Price>12962800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4697,7 +4797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>13041000</Price>
+      <Price>13211000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4747,7 +4847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18701000</Price>
+      <Price>18953400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4797,7 +4897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>13072000</Price>
+      <Price>13242400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4847,7 +4947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18672000</Price>
+      <Price>18924000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4897,7 +4997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>13440000</Price>
+      <Price>13615200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4947,7 +5047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>20756000</Price>
+      <Price>21067600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4997,7 +5097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>14639000</Price>
+      <Price>14834600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5047,7 +5147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>13440000</Price>
+      <Price>13615200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5097,57 +5197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12980000</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>290</ExternalId>
-    <Description>ЖК Легенда Марусино, этаж 3, номер квартиры К290</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>4</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Люберцы, Марусино</Address>
-    <FlatRoomsCount>3</FlatRoomsCount>
-    <TotalArea>77.8</TotalArea>
-    <LivingArea>44.0</LivingArea>
-    <KitchenArea>10.5</KitchenArea>
-    <FloorNumber>3</FloorNumber>
-    <JKSchema>
-      <Id>5139780</Id>
-      <Name>Легенда Марусино</Name>
-      <House>
-        <Id>1.2</Id>
-        <Name>1.2</Name>
-        <Flat>
-          <FlatNumber>К290</FlatNumber>
-          <SectionNumber>7</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/b6def28499ed30208f5a95bf07e4bc8d3c4236a9dfcdc16e91e02eb9c7014e43.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/ecb621a5a8873ee2fd3e077a4b69dd9575284cac8a146d5a8bb7017de69c1b9c.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>7</FloorsCount>
-      <Deadline>
-        <Quarter>fourth</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>20729000</Price>
+      <Price>13149200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5197,7 +5247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>14639000</Price>
+      <Price>14834600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5247,57 +5297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>13440000</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>296</ExternalId>
-    <Description>ЖК Легенда Марусино, этаж 4, номер квартиры К296</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>4</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Люберцы, Марусино</Address>
-    <FlatRoomsCount>3</FlatRoomsCount>
-    <TotalArea>77.9</TotalArea>
-    <LivingArea>44.0</LivingArea>
-    <KitchenArea>10.5</KitchenArea>
-    <FloorNumber>4</FloorNumber>
-    <JKSchema>
-      <Id>5139780</Id>
-      <Name>Легенда Марусино</Name>
-      <House>
-        <Id>1.2</Id>
-        <Name>1.2</Name>
-        <Flat>
-          <FlatNumber>К296</FlatNumber>
-          <SectionNumber>7</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/a8ca3364beb7d00ca0ce9815b0bf69e7ff4fc1516366d8aa5a114f6b7fb146ba.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/530697fd79d7a0106c92222fd5d56c7d95928beac55b41d1c171763bc1c8582c.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>7</FloorsCount>
-      <Deadline>
-        <Quarter>fourth</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>20756000</Price>
+      <Price>13615200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5347,7 +5347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11496000</Price>
+      <Price>11644400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5397,7 +5397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12301000</Price>
+      <Price>12459800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5447,7 +5447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12301000</Price>
+      <Price>12459800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5497,7 +5497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>19956000</Price>
+      <Price>20255600</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5547,7 +5547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12301000</Price>
+      <Price>12459800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5597,7 +5597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>19983000</Price>
+      <Price>20283000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5647,7 +5647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>17366000</Price>
+      <Price>17599200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5697,7 +5697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18257000</Price>
+      <Price>18503400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5747,7 +5747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12673000</Price>
+      <Price>12838200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5797,57 +5797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18109000</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>330</ExternalId>
-    <Description>ЖК Легенда Марусино, этаж 2, номер квартиры К330</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>4</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Люберцы, Марусино</Address>
-    <FlatRoomsCount>1</FlatRoomsCount>
-    <TotalArea>40.7</TotalArea>
-    <LivingArea>16.4</LivingArea>
-    <KitchenArea>13.9</KitchenArea>
-    <FloorNumber>2</FloorNumber>
-    <JKSchema>
-      <Id>5139780</Id>
-      <Name>Легенда Марусино</Name>
-      <House>
-        <Id>1.2</Id>
-        <Name>1.2</Name>
-        <Flat>
-          <FlatNumber>К330</FlatNumber>
-          <SectionNumber>9</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/647384696bd971e4cf1372915640a08c3d0813a4deb59fa10aeb27bb4671c3a3.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/6451445badab6dc8ca638b1f8d955411049ffeae8ac59a095b9ca72839cc0dc6.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>7</FloorsCount>
-      <Deadline>
-        <Quarter>fourth</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>12489000</Price>
+      <Price>18353400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5897,7 +5847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9243000</Price>
+      <Price>9341800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5947,7 +5897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9880000</Price>
+      <Price>10002800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5997,7 +5947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18109000</Price>
+      <Price>18353400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6047,22 +5997,22 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12489000</Price>
+      <Price>12651800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
   </object>
   <object>
-    <ExternalId>aaca4d57-90ea-ee11-b20e-faa2509cb15a</ExternalId>
-    <Description>ЖК Легенда Коренево, этаж 3, номер квартиры К15</Description>
+    <ExternalId>b60f5251-90ea-ee11-b20e-faa2509cb15a</ExternalId>
+    <Description>ЖК Легенда Коренево, этаж 2, номер квартиры К9</Description>
     <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>3</FlatOnFloorNumber>
+    <FlatOnFloorNumber>9</FlatOnFloorNumber>
     <Address>Россия, Московская область, Железнодорожный, Коренево</Address>
-    <FlatRoomsCount>2</FlatRoomsCount>
-    <TotalArea>53.6</TotalArea>
-    <LivingArea>31.5</LivingArea>
-    <KitchenArea>6.0</KitchenArea>
-    <FloorNumber>3</FloorNumber>
+    <FlatRoomsCount>1</FlatRoomsCount>
+    <TotalArea>36.0</TotalArea>
+    <LivingArea>14.2</LivingArea>
+    <KitchenArea>12.9</KitchenArea>
+    <FloorNumber>2</FloorNumber>
     <JKSchema>
       <Id>4703796</Id>
       <Name>Легенда Коренево</Name>
@@ -6070,7 +6020,7 @@
         <Id>Корпус 1</Id>
         <Name>Корпус 1</Name>
         <Flat>
-          <FlatNumber>К15</FlatNumber>
+          <FlatNumber>К9</FlatNumber>
           <SectionNumber>1</SectionNumber>
         </Flat>
       </House>
@@ -6079,12 +6029,12 @@
       <Email>info@rusich.group</Email>
     </SubAgent>
     <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/dad622d3112c54bf6e8acb8e66200cb7a70b5f75a888fae667dc74c2a7601d83.png</FullUrl>
+      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/0b6c630cd64b9aed331d9236c9cbb410f289224c6bb3adcca130173e3225bbd8.png</FullUrl>
       <PhotoType>realtyObjectLayout</PhotoType>
     </LayoutPhoto>
     <Photos>
       <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/885213c2edc21b698c6ae44c4f06503556e16204c8e296a78cc45aa9d4723f93.png</FullUrl>
+        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/a4454f99517cacd8c4d76de5ac29793481a80de6523701c0b2f436f776f28b8e.png</FullUrl>
         <PhotoType>realtyObject</PhotoType>
       </PhotoSchema>
     </Photos>
@@ -6097,7 +6047,57 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18249756</Price>
+      <Price>13504893</Price>
+      <Currency>rur</Currency>
+      <MortgageAllowed>true</MortgageAllowed>
+    </BargainTerms>
+  </object>
+  <object>
+    <ExternalId>eb0f5251-90ea-ee11-b20e-faa2509cb15a</ExternalId>
+    <Description>ЖК Легенда Коренево, этаж 2, номер квартиры К10</Description>
+    <Category>newBuildingFlatSale</Category>
+    <FlatOnFloorNumber>10</FlatOnFloorNumber>
+    <Address>Россия, Московская область, Железнодорожный, Коренево</Address>
+    <FlatRoomsCount>2</FlatRoomsCount>
+    <TotalArea>53.7</TotalArea>
+    <LivingArea>31.5</LivingArea>
+    <KitchenArea>6.0</KitchenArea>
+    <FloorNumber>2</FloorNumber>
+    <JKSchema>
+      <Id>4703796</Id>
+      <Name>Легенда Коренево</Name>
+      <House>
+        <Id>Корпус 1</Id>
+        <Name>Корпус 1</Name>
+        <Flat>
+          <FlatNumber>К10</FlatNumber>
+          <SectionNumber>1</SectionNumber>
+        </Flat>
+      </House>
+    </JKSchema>
+    <SubAgent>
+      <Email>info@rusich.group</Email>
+    </SubAgent>
+    <LayoutPhoto>
+      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/5bdcdb78579f07ed62cbd1c70c05cc626526d2631afc797e105fd61cadd97760.png</FullUrl>
+      <PhotoType>realtyObjectLayout</PhotoType>
+    </LayoutPhoto>
+    <Photos>
+      <PhotoSchema>
+        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/a4454f99517cacd8c4d76de5ac29793481a80de6523701c0b2f436f776f28b8e.png</FullUrl>
+        <PhotoType>realtyObject</PhotoType>
+      </PhotoSchema>
+    </Photos>
+    <Building>
+      <FloorsCount>8</FloorsCount>
+      <Deadline>
+        <Quarter>second</Quarter>
+        <Year>2026</Year>
+        <IsComplete>false</IsComplete>
+      </Deadline>
+    </Building>
+    <BargainTerms>
+      <Price>17606145</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6147,7 +6147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6197,7 +6197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6247,7 +6247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6297,7 +6297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18152912</Price>
+      <Price>18474512</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6347,7 +6347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18233548</Price>
+      <Price>18555148</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6397,7 +6397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6447,7 +6447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6497,7 +6497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18249756</Price>
+      <Price>18571356</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6547,7 +6547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6597,7 +6597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6647,7 +6647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18120784</Price>
+      <Price>18441784</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6697,7 +6697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>16739411</Price>
+      <Price>17061611</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6747,7 +6747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6797,7 +6797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6847,7 +6847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6897,7 +6897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9659434</Price>
+      <Price>9829624</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6947,7 +6947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6997,7 +6997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7047,7 +7047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7097,7 +7097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792666</Price>
+      <Price>9964076</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7147,7 +7147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18120784</Price>
+      <Price>18441784</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7197,7 +7197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9659434</Price>
+      <Price>9829624</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7247,7 +7247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7297,7 +7297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7347,7 +7347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7397,57 +7397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>16811715</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>b47dccb1-90ea-ee11-b20e-faa2509cb15a</ExternalId>
-    <Description>ЖК Легенда Коренево, этаж 2, номер квартиры К86</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>2</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Железнодорожный, Коренево</Address>
-    <FlatRoomsCount>1</FlatRoomsCount>
-    <TotalArea>32.9</TotalArea>
-    <LivingArea>14.2</LivingArea>
-    <KitchenArea>8.1</KitchenArea>
-    <FloorNumber>2</FloorNumber>
-    <JKSchema>
-      <Id>4703796</Id>
-      <Name>Легенда Коренево</Name>
-      <House>
-        <Id>Корпус 1</Id>
-        <Name>Корпус 1</Name>
-        <Flat>
-          <FlatNumber>К86</FlatNumber>
-          <SectionNumber>2</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/acf5786b8f24c5af49c22bae5f93d1baea60f4411c51605948ddbe60bd2289fb.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/77e19525953197f969f2189591de908fc37c6a83289f6ca979d4035508b4c03b.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>8</FloorsCount>
-      <Deadline>
-        <Quarter>second</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>12195114</Price>
+      <Price>17132115</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7497,7 +7447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>17251759</Price>
+      <Price>17573359</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7547,7 +7497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18040432</Price>
+      <Price>18361432</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7597,7 +7547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725934</Price>
+      <Price>9897954</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7647,7 +7597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7697,7 +7647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7747,7 +7697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7797,7 +7747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18169062</Price>
+      <Price>18491262</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7847,7 +7797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9593161</Price>
+      <Price>9763351</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7897,7 +7847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7947,7 +7897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -7997,7 +7947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9659434</Price>
+      <Price>9830234</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8047,7 +7997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12266118</Price>
+      <Price>12464118</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8097,7 +8047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18152912</Price>
+      <Price>18474512</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8147,7 +8097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9897347</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8197,7 +8147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8247,7 +8197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9897347</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8297,7 +8247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18249756</Price>
+      <Price>18571356</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8347,7 +8297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8397,7 +8347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8447,7 +8397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9897347</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8497,7 +8447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18233548</Price>
+      <Price>18555748</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8547,7 +8497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18152912</Price>
+      <Price>18475112</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8597,7 +8547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8647,7 +8597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8697,7 +8647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8747,7 +8697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9897347</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8797,57 +8747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18120784</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>178a7e06-91ea-ee11-b20e-faa2509cb15a</ExternalId>
-    <Description>ЖК Легенда Коренево, этаж 7, номер квартиры К155</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>11</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Железнодорожный, Коренево</Address>
-    <FlatRoomsCount>1</FlatRoomsCount>
-    <TotalArea>32.7</TotalArea>
-    <LivingArea>14.1</LivingArea>
-    <KitchenArea>8.1</KitchenArea>
-    <FloorNumber>7</FloorNumber>
-    <JKSchema>
-      <Id>4703796</Id>
-      <Name>Легенда Коренево</Name>
-      <House>
-        <Id>Корпус 1</Id>
-        <Name>Корпус 1</Name>
-        <Flat>
-          <FlatNumber>К155</FlatNumber>
-          <SectionNumber>2</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/d7d5972bad264abbd3b4c538255f620f292bf06682855f26ed3a35f7fdb245f9.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/04a11a021161662e6965a6683239d2e64f5e097be6338f9fec4aad3990decb33.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>8</FloorsCount>
-      <Deadline>
-        <Quarter>second</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>11389103</Price>
+      <Price>18441184</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8897,7 +8797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12266118</Price>
+      <Price>12464118</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8947,7 +8847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12337330</Price>
+      <Price>12535930</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8997,7 +8897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11455999</Price>
+      <Price>11652199</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -9047,7 +8947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18314415</Price>
+      <Price>18637215</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -9097,7 +8997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9593161</Price>
+      <Price>9763351</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -9147,7 +9047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -9197,7 +9097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -9247,7 +9147,57 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
+      <Currency>rur</Currency>
+      <MortgageAllowed>true</MortgageAllowed>
+    </BargainTerms>
+  </object>
+  <object>
+    <ExternalId>4884b312-91ea-ee11-b20e-faa2509cb15a</ExternalId>
+    <Description>ЖК Легенда Коренево, этаж 8, номер квартиры К165</Description>
+    <Category>newBuildingFlatSale</Category>
+    <FlatOnFloorNumber>9</FlatOnFloorNumber>
+    <Address>Россия, Московская область, Железнодорожный, Коренево</Address>
+    <FlatRoomsCount>1</FlatRoomsCount>
+    <TotalArea>35.7</TotalArea>
+    <LivingArea>14.1</LivingArea>
+    <KitchenArea>12.9</KitchenArea>
+    <FloorNumber>8</FloorNumber>
+    <JKSchema>
+      <Id>4703796</Id>
+      <Name>Легенда Коренево</Name>
+      <House>
+        <Id>Корпус 1</Id>
+        <Name>Корпус 1</Name>
+        <Flat>
+          <FlatNumber>К165</FlatNumber>
+          <SectionNumber>2</SectionNumber>
+        </Flat>
+      </House>
+    </JKSchema>
+    <SubAgent>
+      <Email>info@rusich.group</Email>
+    </SubAgent>
+    <LayoutPhoto>
+      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/23cbd2a44cce46ec19979f928e63c86385c8c0c2d36647e72fe316fc90ee817c.png</FullUrl>
+      <PhotoType>realtyObjectLayout</PhotoType>
+    </LayoutPhoto>
+    <Photos>
+      <PhotoSchema>
+        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/04a11a021161662e6965a6683239d2e64f5e097be6338f9fec4aad3990decb33.png</FullUrl>
+        <PhotoType>realtyObject</PhotoType>
+      </PhotoSchema>
+    </Photos>
+    <Building>
+      <FloorsCount>8</FloorsCount>
+      <Deadline>
+        <Quarter>second</Quarter>
+        <Year>2026</Year>
+        <IsComplete>false</IsComplete>
+      </Deadline>
+    </Building>
+    <BargainTerms>
+      <Price>13392352</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -9297,7 +9247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18249756</Price>
+      <Price>18571356</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -9347,7 +9297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11590378</Price>
+      <Price>11787778</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -9397,7 +9347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -9447,7 +9397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -9497,57 +9447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18185213</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>62776791-91ea-ee11-b20e-faa2509cb15a</ExternalId>
-    <Description>ЖК Легенда Коренево, этаж 4, номер квартиры К35</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>11</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Железнодорожный, Коренево</Address>
-    <FlatRoomsCount>1</FlatRoomsCount>
-    <TotalArea>32.8</TotalArea>
-    <LivingArea>14.1</LivingArea>
-    <KitchenArea>8.1</KitchenArea>
-    <FloorNumber>4</FloorNumber>
-    <JKSchema>
-      <Id>4703796</Id>
-      <Name>Легенда Коренево</Name>
-      <House>
-        <Id>Корпус 2</Id>
-        <Name>Корпус 2</Name>
-        <Flat>
-          <FlatNumber>К35</FlatNumber>
-          <SectionNumber>1</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/3aeb5fd06c1f78df5f001b6d159075b16daec8115b10183d5c68c623adc89d38.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/995dee308cf093bf6c9dd5defb2925d3f4c0f6b48b2ef72fcf2f8d3e1db64af2.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>8</FloorsCount>
-      <Deadline>
-        <Quarter>second</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>11523091</Price>
+      <Price>18506813</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -9597,7 +9497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -9647,57 +9547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>2fd0589d-91ea-ee11-b20e-faa2509cb15a</ExternalId>
-    <Description>ЖК Легенда Коренево, этаж 5, номер квартиры К44</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>8</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Железнодорожный, Коренево</Address>
-    <FlatRoomsCount>9</FlatRoomsCount>
-    <TotalArea>28.1</TotalArea>
-    <LivingArea>14.5</LivingArea>
-    <KitchenArea>5.5</KitchenArea>
-    <FloorNumber>5</FloorNumber>
-    <JKSchema>
-      <Id>4703796</Id>
-      <Name>Легенда Коренево</Name>
-      <House>
-        <Id>Корпус 2</Id>
-        <Name>Корпус 2</Name>
-        <Flat>
-          <FlatNumber>К44</FlatNumber>
-          <SectionNumber>1</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/98dc124b7c616671863b93798ce66fce1dd0ceeed32f32c6c4c952bc450b9f51.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/995dee308cf093bf6c9dd5defb2925d3f4c0f6b48b2ef72fcf2f8d3e1db64af2.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>8</FloorsCount>
-      <Deadline>
-        <Quarter>second</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -9747,57 +9597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11523091</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>cd4249af-91ea-ee11-b20e-faa2509cb15a</ExternalId>
-    <Description>ЖК Легенда Коренево, этаж 6, номер квартиры К60</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>12</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Железнодорожный, Коренево</Address>
-    <FlatRoomsCount>1</FlatRoomsCount>
-    <TotalArea>32.9</TotalArea>
-    <LivingArea>14.1</LivingArea>
-    <KitchenArea>8.1</KitchenArea>
-    <FloorNumber>6</FloorNumber>
-    <JKSchema>
-      <Id>4703796</Id>
-      <Name>Легенда Коренево</Name>
-      <House>
-        <Id>Корпус 2</Id>
-        <Name>Корпус 2</Name>
-        <Flat>
-          <FlatNumber>К60</FlatNumber>
-          <SectionNumber>1</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/22da52a2a97a9fbedd7f8be0d274015a60278b136bc8ce1cf50a1187b4051ade.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/995dee308cf093bf6c9dd5defb2925d3f4c0f6b48b2ef72fcf2f8d3e1db64af2.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>8</FloorsCount>
-      <Deadline>
-        <Quarter>second</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>12195114</Price>
+      <Price>11719891</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -9847,7 +9647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -9897,7 +9697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9593161</Price>
+      <Price>9763351</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -9947,7 +9747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18152912</Price>
+      <Price>18473912</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -9997,7 +9797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18314415</Price>
+      <Price>18637215</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10047,7 +9847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10097,7 +9897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10147,7 +9947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10197,7 +9997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9659434</Price>
+      <Price>9830234</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10247,7 +10047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18152912</Price>
+      <Price>18473912</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10297,7 +10097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11523091</Price>
+      <Price>11719891</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10347,7 +10147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10397,7 +10197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10447,7 +10247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792666</Price>
+      <Price>9964076</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10497,7 +10297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18281884</Price>
+      <Price>18604684</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10547,7 +10347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11455999</Price>
+      <Price>11652199</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10597,7 +10397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12337330</Price>
+      <Price>12535930</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10647,7 +10447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10697,7 +10497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12266118</Price>
+      <Price>12464118</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10747,7 +10547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10797,7 +10597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18056469</Price>
+      <Price>18377469</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10847,7 +10647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10897,7 +10697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10947,7 +10747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12266118</Price>
+      <Price>12464118</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -10997,7 +10797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11047,7 +10847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11097,7 +10897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11147,7 +10947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18152912</Price>
+      <Price>18474512</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11197,7 +10997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18120784</Price>
+      <Price>18442384</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11247,7 +11047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11297,7 +11097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11347,7 +11147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18120784</Price>
+      <Price>18442384</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11397,7 +11197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11447,7 +11247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11497,7 +11297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11547,7 +11347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18088597</Price>
+      <Price>18409597</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11597,7 +11397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11590378</Price>
+      <Price>11787178</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11647,7 +11447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11697,57 +11497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9593161</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>88c7b2e7-92ea-ee11-b20e-faa2509cb15a</ExternalId>
-    <Description>ЖК Легенда Коренево, этаж 3, номер квартиры К15</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>3</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Железнодорожный, Коренево</Address>
-    <FlatRoomsCount>2</FlatRoomsCount>
-    <TotalArea>53.6</TotalArea>
-    <LivingArea>31.6</LivingArea>
-    <KitchenArea>6.0</KitchenArea>
-    <FloorNumber>3</FloorNumber>
-    <JKSchema>
-      <Id>4703796</Id>
-      <Name>Легенда Коренево</Name>
-      <House>
-        <Id>Корпус 3</Id>
-        <Name>Корпус 3</Name>
-        <Flat>
-          <FlatNumber>К15</FlatNumber>
-          <SectionNumber>1</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/f8e48b357d85fd05315e8181d2b1cb80d2dec4a57db8c05969c814054ec66900.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/86cd8d2e480125212376c488945626009e4594c1519dfd48a28d7cdd975888c1.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>8</FloorsCount>
-      <Deadline>
-        <Quarter>second</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>18104690</Price>
+      <Price>9763351</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11797,7 +11547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11847,7 +11597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725934</Price>
+      <Price>9899784</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11897,7 +11647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9897347</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11947,7 +11697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -11997,7 +11747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18120784</Price>
+      <Price>18442384</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12047,7 +11797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12097,7 +11847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18233548</Price>
+      <Price>18555748</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12147,7 +11897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11590378</Price>
+      <Price>11787178</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12197,7 +11947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12247,7 +11997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11455999</Price>
+      <Price>11652199</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12297,7 +12047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11823703</Price>
+      <Price>12020503</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12347,7 +12097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18056469</Price>
+      <Price>18377469</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12397,7 +12147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966670</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12447,7 +12197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033780</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12497,7 +12247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11590378</Price>
+      <Price>11788378</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12547,7 +12297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12266118</Price>
+      <Price>12464718</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12597,7 +12347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9659434</Price>
+      <Price>9830234</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12647,7 +12397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725934</Price>
+      <Price>9899174</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12697,7 +12447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12747,7 +12497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>13011689</Price>
+      <Price>13208489</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12797,7 +12547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12847,7 +12597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18104690</Price>
+      <Price>18426290</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12897,7 +12647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12337226</Price>
+      <Price>12537026</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12947,7 +12697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12997,7 +12747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792666</Price>
+      <Price>9964076</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13047,7 +12797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792666</Price>
+      <Price>9964076</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13097,7 +12847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9593161</Price>
+      <Price>9763351</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13147,7 +12897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13197,7 +12947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13247,7 +12997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9659434</Price>
+      <Price>9830234</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13297,7 +13047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11455999</Price>
+      <Price>11652199</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13347,7 +13097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12266118</Price>
+      <Price>12464118</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13397,7 +13147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11455999</Price>
+      <Price>11652799</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13447,7 +13197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725934</Price>
+      <Price>9899784</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13497,7 +13247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>17992268</Price>
+      <Price>18313268</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13547,7 +13297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11823703</Price>
+      <Price>12020503</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13597,7 +13347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12266118</Price>
+      <Price>12464718</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13647,7 +13397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11523091</Price>
+      <Price>11719891</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13697,7 +13447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13747,7 +13497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13797,7 +13547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18185213</Price>
+      <Price>18507413</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13847,7 +13597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12337330</Price>
+      <Price>12535930</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13897,7 +13647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>13037871</Price>
+      <Price>13234671</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13947,7 +13697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -13997,7 +13747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14047,7 +13797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12337330</Price>
+      <Price>12535930</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14097,7 +13847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18056469</Price>
+      <Price>18377469</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14147,7 +13897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14197,7 +13947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725934</Price>
+      <Price>9899174</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14247,7 +13997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9659434</Price>
+      <Price>9830234</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14297,7 +14047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18056469</Price>
+      <Price>18376869</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14347,7 +14097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12266118</Price>
+      <Price>12464718</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14397,7 +14147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11523091</Price>
+      <Price>11719891</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14447,7 +14197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14497,7 +14247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725934</Price>
+      <Price>9899174</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14547,7 +14297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12266118</Price>
+      <Price>12464118</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14597,7 +14347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11823703</Price>
+      <Price>12020503</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14647,7 +14397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12195114</Price>
+      <Price>12393114</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14697,7 +14447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11389103</Price>
+      <Price>11585303</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14747,7 +14497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14797,7 +14547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14847,7 +14597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14897,7 +14647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11455999</Price>
+      <Price>11652199</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -14947,57 +14697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12195114</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>e2384709-95ea-ee11-b20e-faa2509cb15a</ExternalId>
-    <Description>ЖК Легенда Коренево, этаж 3, номер квартиры К15</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>3</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Железнодорожный, Коренево</Address>
-    <FlatRoomsCount>2</FlatRoomsCount>
-    <TotalArea>53.6</TotalArea>
-    <LivingArea>31.5</LivingArea>
-    <KitchenArea>6.0</KitchenArea>
-    <FloorNumber>3</FloorNumber>
-    <JKSchema>
-      <Id>4703796</Id>
-      <Name>Легенда Коренево</Name>
-      <House>
-        <Id>Корпус 4</Id>
-        <Name>Корпус 4</Name>
-        <Flat>
-          <FlatNumber>К15</FlatNumber>
-          <SectionNumber>1</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/8a02d66217b62d31dc4b139d0ad12aaf42476d6bb7ad689c40abb4082b560958.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/cb53c62c0bbafa68a14a3c7bf0b3025bdd9d1433704302f381957e6e4ef95902.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>8</FloorsCount>
-      <Deadline>
-        <Quarter>second</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>18120784</Price>
+      <Price>12393114</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15047,7 +14747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15097,7 +14797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15147,57 +14847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11455999</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>51f1371b-95ea-ee11-b20e-faa2509cb15a</ExternalId>
-    <Description>ЖК Легенда Коренево, этаж 4, номер квартиры К29</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>5</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Железнодорожный, Коренево</Address>
-    <FlatRoomsCount>9</FlatRoomsCount>
-    <TotalArea>28.1</TotalArea>
-    <LivingArea>14.5</LivingArea>
-    <KitchenArea>5.5</KitchenArea>
-    <FloorNumber>4</FloorNumber>
-    <JKSchema>
-      <Id>4703796</Id>
-      <Name>Легенда Коренево</Name>
-      <House>
-        <Id>Корпус 4</Id>
-        <Name>Корпус 4</Name>
-        <Flat>
-          <FlatNumber>К29</FlatNumber>
-          <SectionNumber>1</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/dcb27c8be1d93c59f734f9d83d53f9c54c3e0768ad1d28bfd6beae2fc8134e0f.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/cb53c62c0bbafa68a14a3c7bf0b3025bdd9d1433704302f381957e6e4ef95902.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>8</FloorsCount>
-      <Deadline>
-        <Quarter>second</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>9792666</Price>
+      <Price>11652799</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15247,7 +14897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9925436</Price>
+      <Price>10100506</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15297,7 +14947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15347,7 +14997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15397,7 +15047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18249756</Price>
+      <Price>18571956</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15447,7 +15097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15497,7 +15147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15547,7 +15197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18120784</Price>
+      <Price>18441784</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15597,7 +15247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15647,7 +15297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15697,7 +15347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15747,7 +15397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15797,7 +15447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11389103</Price>
+      <Price>11585303</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15847,7 +15497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15897,7 +15547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15947,7 +15597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -15997,7 +15647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792666</Price>
+      <Price>9964076</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16047,7 +15697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12124315</Price>
+      <Price>12321715</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16097,7 +15747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18249756</Price>
+      <Price>18572556</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16147,7 +15797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792666</Price>
+      <Price>9964076</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16197,7 +15847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16247,7 +15897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16297,7 +15947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18314415</Price>
+      <Price>18637215</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16347,7 +15997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9659434</Price>
+      <Price>9830234</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16397,7 +16047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16447,7 +16097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16497,7 +16147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18024396</Price>
+      <Price>18344796</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16547,7 +16197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11389103</Price>
+      <Price>11585303</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16597,7 +16247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12195114</Price>
+      <Price>12393114</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16647,7 +16297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9659434</Price>
+      <Price>9830234</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16697,7 +16347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16747,7 +16397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16797,7 +16447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9659434</Price>
+      <Price>9830234</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16847,7 +16497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18024396</Price>
+      <Price>18345396</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16897,7 +16547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9659434</Price>
+      <Price>9830234</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16947,7 +16597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -16997,7 +16647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17047,7 +16697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792666</Price>
+      <Price>9964076</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17097,7 +16747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18152912</Price>
+      <Price>18475112</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17147,7 +16797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18056469</Price>
+      <Price>18377469</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17197,7 +16847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9659434</Price>
+      <Price>9830234</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17247,7 +16897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17297,7 +16947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17347,7 +16997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9659434</Price>
+      <Price>9830234</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17397,7 +17047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18152912</Price>
+      <Price>18474512</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17447,7 +17097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>17992268</Price>
+      <Price>18312668</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17497,7 +17147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17547,7 +17197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725934</Price>
+      <Price>9899174</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17597,7 +17247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17647,7 +17297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17697,7 +17347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18120784</Price>
+      <Price>18442384</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17747,7 +17397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17797,7 +17447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17847,7 +17497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9659434</Price>
+      <Price>9829624</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17897,7 +17547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18152912</Price>
+      <Price>18475112</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17947,7 +17597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12266118</Price>
+      <Price>12464718</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -17997,7 +17647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18056469</Price>
+      <Price>18377469</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18047,7 +17697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9593161</Price>
+      <Price>9763351</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18097,7 +17747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725934</Price>
+      <Price>9899174</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18147,7 +17797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18197,7 +17847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18247,7 +17897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11389103</Price>
+      <Price>11585303</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18297,7 +17947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>10788021</Price>
+      <Price>10982421</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18347,7 +17997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18120784</Price>
+      <Price>18442984</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18397,7 +18047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9659434</Price>
+      <Price>9829624</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18447,7 +18097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9594059</Price>
+      <Price>9764859</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18497,7 +18147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725934</Price>
+      <Price>9899174</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18547,7 +18197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18217341</Price>
+      <Price>18539541</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18597,7 +18247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11422600</Price>
+      <Price>11618800</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18647,7 +18297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18249756</Price>
+      <Price>18573156</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18697,7 +18347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18747,7 +18397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12195114</Price>
+      <Price>12393114</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18797,57 +18447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>f18ceaa9-96ea-ee11-b20e-faa2509cb15a</ExternalId>
-    <Description>ЖК Легенда Коренево, этаж 4, номер квартиры К41</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>10</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Железнодорожный, Коренево</Address>
-    <FlatRoomsCount>1</FlatRoomsCount>
-    <TotalArea>32.5</TotalArea>
-    <LivingArea>14.0</LivingArea>
-    <KitchenArea>8.1</KitchenArea>
-    <FloorNumber>4</FloorNumber>
-    <JKSchema>
-      <Id>4703796</Id>
-      <Name>Легенда Коренево</Name>
-      <House>
-        <Id>Корпус 5</Id>
-        <Name>Корпус 5</Name>
-        <Flat>
-          <FlatNumber>К41</FlatNumber>
-          <SectionNumber>1</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/a7eca8d8fbb7f6a4ee7e84ef5c3fc14624d2127abd4ad8d81fea6a18c1c5afd6.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/6e5839b89a1ab0c57153aec504664234a5d548746ab79b47484c45e8a5228a9e.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>8</FloorsCount>
-      <Deadline>
-        <Quarter>second</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>11289004</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18897,7 +18497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12337330</Price>
+      <Price>12535930</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18947,7 +18547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792666</Price>
+      <Price>9964076</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -18997,7 +18597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19047,7 +18647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19097,7 +18697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12195114</Price>
+      <Price>12392514</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19147,7 +18747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18185213</Price>
+      <Price>18508013</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19197,7 +18797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19247,7 +18847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19297,7 +18897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19347,7 +18947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18152912</Price>
+      <Price>18474512</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19397,7 +18997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11355704</Price>
+      <Price>11551304</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19447,7 +19047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18185213</Price>
+      <Price>18508013</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19497,7 +19097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19547,7 +19147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19597,7 +19197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12337330</Price>
+      <Price>12535930</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19647,7 +19247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12266118</Price>
+      <Price>12464118</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19697,7 +19297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11455999</Price>
+      <Price>11652799</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19747,7 +19347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19797,7 +19397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9858710</Price>
+      <Price>10033170</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19847,7 +19447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725934</Price>
+      <Price>9899174</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19897,7 +19497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11289004</Price>
+      <Price>11484004</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -19947,57 +19547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12266118</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>7c80f628-97ea-ee11-b20e-faa2509cb15a</ExternalId>
-    <Description>ЖК Легенда Коренево, этаж 1, номер квартиры К88</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>2</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Железнодорожный, Коренево</Address>
-    <FlatRoomsCount>1</FlatRoomsCount>
-    <TotalArea>32.3</TotalArea>
-    <LivingArea>14.0</LivingArea>
-    <KitchenArea>8.0</KitchenArea>
-    <FloorNumber>1</FloorNumber>
-    <JKSchema>
-      <Id>4703796</Id>
-      <Name>Легенда Коренево</Name>
-      <House>
-        <Id>Корпус 5</Id>
-        <Name>Корпус 5</Name>
-        <Flat>
-          <FlatNumber>К88</FlatNumber>
-          <SectionNumber>2</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/703947a5fd7b34554f26a6d5d37edbf037e2bcc624b667896373abf2cf707270.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/aecb20dc840060a73454115d5fd8674d63573a3e19120a6e15c01fa240262314.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>8</FloorsCount>
-      <Deadline>
-        <Quarter>second</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>10787919</Price>
+      <Price>12464718</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20047,7 +19597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792666</Price>
+      <Price>9964076</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20097,7 +19647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20147,7 +19697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20197,7 +19747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9659434</Price>
+      <Price>9829624</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20247,7 +19797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18088597</Price>
+      <Price>18409597</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20297,7 +19847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20347,7 +19897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725934</Price>
+      <Price>9899174</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20397,7 +19947,57 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18056469</Price>
+      <Price>18378069</Price>
+      <Currency>rur</Currency>
+      <MortgageAllowed>true</MortgageAllowed>
+    </BargainTerms>
+  </object>
+  <object>
+    <ExternalId>745f1f53-97ea-ee11-b20e-faa2509cb15a</ExternalId>
+    <Description>ЖК Легенда Коренево, этаж 4, номер квартиры К120</Description>
+    <Category>newBuildingFlatSale</Category>
+    <FlatOnFloorNumber>1</FlatOnFloorNumber>
+    <Address>Россия, Московская область, Железнодорожный, Коренево</Address>
+    <FlatRoomsCount>1</FlatRoomsCount>
+    <TotalArea>33.1</TotalArea>
+    <LivingArea>14.1</LivingArea>
+    <KitchenArea>8.1</KitchenArea>
+    <FloorNumber>4</FloorNumber>
+    <JKSchema>
+      <Id>4703796</Id>
+      <Name>Легенда Коренево</Name>
+      <House>
+        <Id>Корпус 5</Id>
+        <Name>Корпус 5</Name>
+        <Flat>
+          <FlatNumber>К120</FlatNumber>
+          <SectionNumber>2</SectionNumber>
+        </Flat>
+      </House>
+    </JKSchema>
+    <SubAgent>
+      <Email>info@rusich.group</Email>
+    </SubAgent>
+    <LayoutPhoto>
+      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/22275c434399f103f708976495a9cc83b633b422ebe28b98ffe4dabc85897b36.png</FullUrl>
+      <PhotoType>realtyObjectLayout</PhotoType>
+    </LayoutPhoto>
+    <Photos>
+      <PhotoSchema>
+        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/b8f31d2056e17b69275047d7d3e6e3440545a11f60822f68251855882887426e.png</FullUrl>
+        <PhotoType>realtyObject</PhotoType>
+      </PhotoSchema>
+    </Photos>
+    <Building>
+      <FloorsCount>8</FloorsCount>
+      <Deadline>
+        <Quarter>second</Quarter>
+        <Year>2026</Year>
+        <IsComplete>false</IsComplete>
+      </Deadline>
+    </Building>
+    <BargainTerms>
+      <Price>12464718</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20447,7 +20047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792666</Price>
+      <Price>9964076</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20497,7 +20097,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725934</Price>
+      <Price>9899174</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20547,7 +20147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20597,7 +20197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20647,57 +20247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18120784</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>c9bd345f-97ea-ee11-b20e-faa2509cb15a</ExternalId>
-    <Description>ЖК Легенда Коренево, этаж 4, номер квартиры К130</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>11</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Железнодорожный, Коренево</Address>
-    <FlatRoomsCount>1</FlatRoomsCount>
-    <TotalArea>32.9</TotalArea>
-    <LivingArea>14.2</LivingArea>
-    <KitchenArea>8.1</KitchenArea>
-    <FloorNumber>4</FloorNumber>
-    <JKSchema>
-      <Id>4703796</Id>
-      <Name>Легенда Коренево</Name>
-      <House>
-        <Id>Корпус 5</Id>
-        <Name>Корпус 5</Name>
-        <Flat>
-          <FlatNumber>К130</FlatNumber>
-          <SectionNumber>2</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/d2d522ba0d8858882b12f49a0a0662aa050b288a8db3b524e6bd1768948a3c56.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/b8f31d2056e17b69275047d7d3e6e3440545a11f60822f68251855882887426e.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>8</FloorsCount>
-      <Deadline>
-        <Quarter>second</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>11590378</Price>
+      <Price>18442984</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20747,7 +20297,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20797,7 +20347,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20847,7 +20397,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20897,7 +20447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20947,7 +20497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792666</Price>
+      <Price>9964076</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -20997,7 +20547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725934</Price>
+      <Price>9899174</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -21047,7 +20597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -21097,7 +20647,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -21147,57 +20697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18185213</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>248b167d-97ea-ee11-b20e-faa2509cb15a</ExternalId>
-    <Description>ЖК Легенда Коренево, этаж 6, номер квартиры К154</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>11</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Железнодорожный, Коренево</Address>
-    <FlatRoomsCount>1</FlatRoomsCount>
-    <TotalArea>32.8</TotalArea>
-    <LivingArea>14.2</LivingArea>
-    <KitchenArea>8.1</KitchenArea>
-    <FloorNumber>6</FloorNumber>
-    <JKSchema>
-      <Id>4703796</Id>
-      <Name>Легенда Коренево</Name>
-      <House>
-        <Id>Корпус 5</Id>
-        <Name>Корпус 5</Name>
-        <Flat>
-          <FlatNumber>К154</FlatNumber>
-          <SectionNumber>2</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/0be07a2be9b8021a4399471cb8c4eb1e2c62a5c26057696b283073c3b79bff04.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/korenevo_layouts/b8f31d2056e17b69275047d7d3e6e3440545a11f60822f68251855882887426e.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>8</FloorsCount>
-      <Deadline>
-        <Quarter>second</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>11523091</Price>
+      <Price>18508013</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -21247,7 +20747,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725937</Price>
+      <Price>9896737</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -21297,7 +20797,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792210</Price>
+      <Price>9966060</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -21347,7 +20847,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9659434</Price>
+      <Price>9829624</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -21397,7 +20897,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725934</Price>
+      <Price>9899174</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -21447,7 +20947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9725934</Price>
+      <Price>9899174</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -21497,7 +20997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9792666</Price>
+      <Price>9964076</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
