@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <feed>
   <feed_version>2</feed_version>
-  <generated>2026-12-17T16:29:29Z</generated>
+  <generated>2026-12-17T21:09:46Z</generated>
   <object>
     <ExternalId>38</ExternalId>
     <Description>ЖК Легенда Марусино, этаж 2, номер квартиры К38</Description>
@@ -548,56 +548,6 @@
     </Building>
     <BargainTerms>
       <Price>9228600</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>17</ExternalId>
-    <Description>ЖК Легенда Марусино, этаж 4, номер квартиры К17</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>1</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Люберцы, Марусино</Address>
-    <FlatRoomsCount>2</FlatRoomsCount>
-    <TotalArea>56.1</TotalArea>
-    <LivingArea>24.0</LivingArea>
-    <KitchenArea>18.9</KitchenArea>
-    <FloorNumber>4</FloorNumber>
-    <JKSchema>
-      <Id>5139780</Id>
-      <Name>Легенда Марусино</Name>
-      <House>
-        <Id>1.1</Id>
-        <Name>1.1</Name>
-        <Flat>
-          <FlatNumber>К17</FlatNumber>
-          <SectionNumber>1</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/8ba6349297d14ddbca710041502c8559e65ca40d5ca4c69972c642a258db3102.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/9fb7d0b0df1ec1d8956d2d7c1ccc8e918908036113ac01a47e79ef048d9a79ff.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>7</FloorsCount>
-      <Deadline>
-        <Quarter>fourth</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>16935400</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1453,56 +1403,6 @@
     </BargainTerms>
   </object>
   <object>
-    <ExternalId>79</ExternalId>
-    <Description>ЖК Легенда Марусино, этаж 2, номер квартиры К79</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>6</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Люберцы, Марусино</Address>
-    <FlatRoomsCount>2</FlatRoomsCount>
-    <TotalArea>57.0</TotalArea>
-    <LivingArea>29.1</LivingArea>
-    <KitchenArea>15.8</KitchenArea>
-    <FloorNumber>2</FloorNumber>
-    <JKSchema>
-      <Id>5139780</Id>
-      <Name>Легенда Марусино</Name>
-      <House>
-        <Id>1.1</Id>
-        <Name>1.1</Name>
-        <Flat>
-          <FlatNumber>К79</FlatNumber>
-          <SectionNumber>3</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/33625e8dc5fe1369f9318a8eca28ddbf7e3e7e1f16130d394fbcb7181d84be20.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/d540e0556e5bccbb315613a8a34941052e6fdd4c26e2a60c5e640f256f4faa44.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>7</FloorsCount>
-      <Deadline>
-        <Quarter>fourth</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>17207000</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
     <ExternalId>80</ExternalId>
     <Description>ЖК Легенда Марусино, этаж 2, номер квартиры К80</Description>
     <Category>newBuildingFlatSale</Category>
@@ -1998,56 +1898,6 @@
     </Building>
     <BargainTerms>
       <Price>8358400</Price>
-      <Currency>rur</Currency>
-      <MortgageAllowed>true</MortgageAllowed>
-    </BargainTerms>
-  </object>
-  <object>
-    <ExternalId>103</ExternalId>
-    <Description>ЖК Легенда Марусино, этаж 5, номер квартиры К103</Description>
-    <Category>newBuildingFlatSale</Category>
-    <FlatOnFloorNumber>6</FlatOnFloorNumber>
-    <Address>Россия, Московская область, Люберцы, Марусино</Address>
-    <FlatRoomsCount>2</FlatRoomsCount>
-    <TotalArea>56.8</TotalArea>
-    <LivingArea>29.3</LivingArea>
-    <KitchenArea>15.7</KitchenArea>
-    <FloorNumber>5</FloorNumber>
-    <JKSchema>
-      <Id>5139780</Id>
-      <Name>Легенда Марусино</Name>
-      <House>
-        <Id>1.1</Id>
-        <Name>1.1</Name>
-        <Flat>
-          <FlatNumber>К103</FlatNumber>
-          <SectionNumber>3</SectionNumber>
-        </Flat>
-      </House>
-    </JKSchema>
-    <SubAgent>
-      <Email>info@rusich.group</Email>
-    </SubAgent>
-    <LayoutPhoto>
-      <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/eccd17ca9b7a445e170c6317e2e735d3ab83fb112f7e474fe9e8d806f06dc328.png</FullUrl>
-      <PhotoType>realtyObjectLayout</PhotoType>
-    </LayoutPhoto>
-    <Photos>
-      <PhotoSchema>
-        <FullUrl>https://raw.githubusercontent.com/valekvalek/cian-feed-generator/main/legenda/marusino_layouts/2d98b7adfbb601fcd77bfe7a860a2997b12585fd90603d83d7a2aab7d1387d64.png</FullUrl>
-        <PhotoType>realtyObject</PhotoType>
-      </PhotoSchema>
-    </Photos>
-    <Building>
-      <FloorsCount>7</FloorsCount>
-      <Deadline>
-        <Quarter>fourth</Quarter>
-        <Year>2026</Year>
-        <IsComplete>false</IsComplete>
-      </Deadline>
-    </Building>
-    <BargainTerms>
-      <Price>17146200</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
