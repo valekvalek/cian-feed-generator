@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <feed>
   <feed_version>2</feed_version>
-  <generated>2026-12-21T08:45:24Z</generated>
+  <generated>2026-12-21T18:51:25Z</generated>
   <object>
     <ExternalId>b60f5251-90ea-ee11-b20e-faa2509cb15a</ExternalId>
     <Description>ЖК Легенда Коренево, этаж 2, номер квартиры К9</Description>
@@ -2447,7 +2447,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9618510</Price>
+      <Price>10298276</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -6547,7 +6547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>15597600</Price>
+      <Price>16500000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
