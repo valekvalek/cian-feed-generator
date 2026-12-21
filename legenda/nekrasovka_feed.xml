@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <feed>
   <feed_version>2</feed_version>
-  <generated>2026-12-21T08:46:42Z</generated>
+  <generated>2026-12-21T18:52:21Z</generated>
   <object>
     <ExternalId>4</ExternalId>
     <Description>ЖК Легенда Марусино, этаж 1, номер квартиры К4</Description>
@@ -97,7 +97,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>5965068</Price>
+      <Price>7185068</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -147,7 +147,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>13714767</Price>
+      <Price>16519767</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -947,7 +947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>6136197</Price>
+      <Price>7391197</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1247,7 +1247,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>17675181</Price>
+      <Price>21290181</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -1997,7 +1997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>12125712</Price>
+      <Price>14605712</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -2197,7 +2197,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>5769492</Price>
+      <Price>6949492</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3047,7 +3047,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>5745045</Price>
+      <Price>6920045</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -3547,7 +3547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>15646080</Price>
+      <Price>18846080</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4597,7 +4597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>15401610</Price>
+      <Price>18551610</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4947,7 +4947,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>11954583</Price>
+      <Price>14399583</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -4997,7 +4997,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>10707786</Price>
+      <Price>12897786</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5547,7 +5547,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>18310803</Price>
+      <Price>22055803</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -5697,7 +5697,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>14252601</Price>
+      <Price>17167601</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -8497,7 +8497,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>9618510</Price>
+      <Price>10298276</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
@@ -12597,7 +12597,7 @@
       </Deadline>
     </Building>
     <BargainTerms>
-      <Price>15597600</Price>
+      <Price>16500000</Price>
       <Currency>rur</Currency>
       <MortgageAllowed>true</MortgageAllowed>
     </BargainTerms>
